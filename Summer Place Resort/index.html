@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Summer Place Resort</title>
+  </head>
+  <body id="home">
+    <nav>
+      <div class="nav__bar">
+        <div class="nav__header">
+          <div class="logo nav__logo">
+            <div>SC</div>
+            <span>Summer<br />Place</span>
+          </div>
+          <div class="nav__menu__btn" id="menu-btn">
+            <i class="ri-menu-line"></i>
+          </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#booking">Book</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#room">Rooms</a></li>
+          <li><a href="#feature">Features</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#footer">Contacts</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="header">
+      <div class="section__container header__container">
+        <p class="section__subheader"></p>
+        <h1>Relax, Rejuvenate, <br />and Reconnect</h1>
+        <button class="btn" onclick="location.href='#about'">Explore Our Resort!</button>
+      </div>
+    </header>
+
+    <section class="booking" id="booking">
+      <div class="section__container booking__container">
+        <form action="">
+          <div class="input__group">
+            <label for="arrivalDate">Arrival Date</label>
+            <input type="date" id="arrivalDate" required />
+          </div>
+          <div class="input__group">
+            <label for="departureDate">Departure Date</label>
+            <input type="date" id="departureDate" required />
+          </div>
+          <div class="input__group">
+            <label for="guestNum">Guests</label>
+            <input type="number" id="guestNum" placeholder="No. Of Guests" required />
+          </div>
+          <button class="btn" id="check_availability">Check Availability</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section__container about__container">
+        <div class="about__grid">
+          <div class="about__image">
+            <img src="assets/about-1.jpg" alt="about" />
+          </div>
+          <div class="about__card">
+            <span><i class="ri-user-line"></i></span>
+            <h4>Dive into Serenity – Your Perfect Escape Awaits</h4>
+            <p>
+              Experience the tranquility of our expansive azure pools surrounded by lush landscapes that promise relaxation and rejuvenation at every turn.
+            </p>
+          </div>
+          <div class="about__image">
+            <img src="assets/about-2.jpg" alt="about" />
+          </div>
+          <div class="about__card">
+            <span><i class="ri-calendar-check-line"></i></span>
+            <h4>Unwind in Style – Poolside Pleasures Await</h4>
+            <p>Soak up the scenic views from our stylish poolside lounges, designed for ultimate comfort and relaxation. </p>
+          </div>
+        </div>
+        <div class="about__content">
+          <p class="section__subheader">ABOUT THE ROOMS</p>
+          <h2 class="section__header">Discover Your Perfect Stay at Our Elegant Rooms</h2>
+          <p class="section__description">
+            Step into comfort and style with our elegantly designed rooms, each offering a unique blend of luxury and tranquility. Enjoy serene views, plush bedding, and top-notch amenities designed for the ultimate relaxation experience. Perfect for unwinding after a day’s adventures or starting your morning refreshed, our rooms are tailored to make your stay unforgettable
+            .
+          </p>
+          <button class="btn" onclick="location.href='#booking'">Book Now</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="room__container" id="room">
+      <p class="section__subheader">ROOMS</p>
+      <h2 class="section__header">VIEWS</h2>
+      <div class="room__grid">
+        <div class="room__card">
+          <img src="assets/room-1.jpg" alt="room" />
+          <div class="room__card__details">
+            <div>
+              <h4>Step into Your Private Retreat</h4>
+              <p>Our elegantly appointed rooms offer a peaceful escape with spacious balconies and serene views, ensuring every moment of your stay is as relaxing as the next.</p>
+            </div>
+            <a href="#footer"><h3>Contact Us</h3></a>
+          </div>
+        </div>
+        <div class="room__card">
+          <img src="assets/room-2.jpg" alt="room" />
+          <div class="room__card__details">
+            <div>
+              <h4>Your Gateway to Relaxation</h4>
+              <p>Each room is just steps away from our sparkling pool, blending luxurious interiors with breathtaking exteriors for a truly immersive experience.</p>
+            </div>
+            <a href="#footer"><h3>Contact Us</h3></a>
+          </div>
+        </div>
+        <div class="room__card">
+          <img src="assets/room-3.jpg" alt="room" />
+          <div class="room__card__details">
+            <div>
+              <h4>Comfort Meets Style in Your Personal Oasis</h4>
+              <p>
+                Relax in the comfort of our beautifully designed rooms featuring cozy bedding, modern decor, and all the amenities you need for a perfect getaway
+              </p>
+            </div>
+            <a href="#footer"><h3>Contact Us</h3></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="intro">
+      <div class="section__container intro__container">
+        <div class="intro__content">
+          <p class="section__subheader">ABOUT OUR COTTAGE RENTALS</p>
+          <h2 class="section__header">Gather and Relax in Our Cozy Outdoor Lounge</h2>
+          <p class="section__description">
+            Enjoy the fresh air and beautiful surroundings in our comfortable outdoor lounge. Designed for relaxation and social gatherings, this space is perfect for enjoying a morning coffee, an afternoon chat, or a peaceful evening under the stars. With its inviting benches and shaded areas, it’s an ideal spot to take a break and soak in the resort’s natural beauty.
+          </p>
+          <img src="assets/cottage-1.jpg" alt="Cozy Outdoor Lounge" width="150" height="300" style="margin-bottom: 1rem">
+          <button class="btn" onclick="location.href='#booking'">Book Now</button>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="section__container feature__container" id="feature">
+      <p class="section__subheader">FEATURES</p>
+      <h2 class="section__header">Core Features</h2>
+      <div class="feature__grid">
+        <div class="feature__card">
+          <span><i class="ri-thumb-up-line"></i></span>
+          <h4>Have High Rating</h4>
+          <p>
+            We take pride in curating a selection of hotels that consistently
+            receive high ratings and positive reviews.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-time-line"></i></span>
+          <h4>Quiet Hours</h4>
+          <p>
+            We understand that peace and uninterrupted rest are essential for a
+            rejuvenating experience.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-map-pin-line"></i></span>
+          <h4>Best Location</h4>
+          <p>
+            At our hotel booking website, we take pride in offering
+            accommodations in the most prime and sought-after locations.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-close-circle-line"></i></span>
+          <h4>Free Cancellation</h4>
+          <p>
+            We understand that travel plans can change unexpectedly, which is
+            why we offer the flexibility of free cancellation.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-wallet-line"></i></span>
+          <h4>Payment Options</h4>
+          <p>
+            Our hotel booking website offers a range of convenient payment
+            options to suit your preferences.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-coupon-line"></i></span>
+          <h4>Special Offers</h4>
+          <p>
+            Whether you're planning a romantic getaway, or a business trip, our
+            carefully curated special offers cater to all your needs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="section__container facilities__container" id="facilities">
+      <div class="facilities__header">
+        <div>
+          <p class="section__subheader">FACILITIES</p>
+          <h2 class="section__header">Available Facilities</h2>
+        </div>
+        <div class="section__nav">
+          <btn id="nav-btn-left"><span><i class="ri-arrow-left-line"></i></span></btn>
+          <btn id="nav-btn-right"><span><i class="ri-arrow-right-line"></i></span></btn>
+        </div>
+      </div>
+      <div class="facilities__grid" id="facilities__grid">
+        <div class="facilities__card" id="facilitiesCard">
+          <img src="assets/studio-1.jpg" alt="Studio" />
+          <div class="facilities__card__title">
+            <div class="facilities__card__title__guest">
+              <span><i class="ri-group-fill"></i></span>
+              <p>2</p>
+            </div>
+            <p>Php 2000.00</p>
+          </div>
+          <h4>Studio Room</h4>
+          <p>
+            This stylish studio is perfect for 1–2 guests, 
+            featuring a cozy single bed—ideal for solo travelers 
+             or couples looking for a snug retreat.
+          </p>
+        </div>
+        <div class="facilities__card" id="facilitiesCard">
+          <img src="assets/standard-1.jpg" alt="Standard" />
+          <div class="facilities__card__title">
+            <div class="facilities__card__title__guest">
+              <span><i class="ri-group-fill"></i></span>
+              <p>3</p>
+            </div>
+            <p>Php 2500.00</p>
+          </div>
+          <h4>Standard Room</h4>
+          <p>
+            This spacious standard room fits 2–3 guests with a cozy double 
+            bed and extra space. Stylish furnishings and poolside access 
+            make it perfect for small groups or families.
+          </p>
+        </div>
+        <div class="facilities__card" id="facilitiesCard">
+          <img src="assets/premium-1.jpg" alt="Premium" />
+          <div class="facilities__card__title">
+            <div class="facilities__card__title__guest">
+              <span><i class="ri-group-fill"></i></span>
+              <p>4</p>
+            </div>
+            <p>Php 3000.00</p>
+          </div>
+          <h4>Premium Room</h4>
+          <p>
+            This premium room hosts 2–4 guests with a spacious large bed and room 
+            for extra bedding. Its airy layout and modern amenities ensure a 
+            comfortable, upgraded stay.
+          </p>
+        </div>
+        <div class="facilities__card" id="facilitiesCard">
+          <img src="assets/cottage-1.jpg" alt="Ordinary" />
+          <div class="facilities__card__title">
+            <div class="facilities__card__title__guest">
+              <span><i class="ri-group-fill"></i></span>
+              <p>6</p>
+            </div>
+            <p>Php 300.00</p>
+          </div>
+          <h4>Ordinary Cottage</h4>
+          <p>
+            A cozy open-air cottage with a blue ceiling, sturdy tables, and built-in 
+            seating—ideal for casual gatherings and relaxation in a shaded retreat.
+          </p>
+        </div>
+        <div class="facilities__card" id="facilitiesCard">
+          <img src="assets/closed-cottage-1.jpg" alt="Closed" />
+          <div class="facilities__card__title">
+            <div class="facilities__card__title__guest">
+              <span><i class="ri-group-fill"></i></span>
+              <p>6</p>
+            </div>
+            <p>Php 500.00</p>
+          </div>
+          <h4>Closed Type Cottage</h4>
+          <p>
+            A secured cottage with a metal mesh enclosure, sturdy white tables, and 
+            built-in seating—offering a private and shaded space for gatherings.
+          </p>
+        </div>
+        <div class="facilities__card">
+            <img src="assets/pavilion-day-1.jpg" alt="Pavilion" />
+            <div class="facilities__card__title">
+              <div class="facilities__card__title__guest">
+                <span><i class="ri-group-fill"></i></span>
+                <p>20</p>
+              </div>
+              <p>Php 3000.00 (Day) | Php 4000.00 (Night)</p>
+            </div>
+            <h4>Pavilion</h4>
+            <p>
+              An elegant open-air pavilion with a white roof, beige columns, 
+              built-in seating, and lush garden beds—perfect for gatherings 
+              and relaxation amid nature.
+            </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="footer">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <div class="logo footer__logo">
+            <div>SC</div>
+            <span>SUMMER<br />PLACE RESORT</span>
+          </div>
+          <p class="section__description">
+            A resort where you can Rejuvenate, Relax, and Reconnect with Mother Nature
+          </p>
+          <ul class="footer__socials">
+            <li>
+              <a href="#footer"  onClick="unavailable(event)"><i class="ri-youtube-fill"></i></a>
+            </li>
+            <li>
+              <a href="#footer"  onClick="unavailable(event)"><i class="ri-instagram-line"></i></a>
+            </li>
+            <li>
+              <a href="https://web.facebook.com/summerplaceresort"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="#footer"  onClick="unavailable(event)"><i class="ri-linkedin-fill"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <div class="footer__links">
+            <li><a href="#booking">Online Booking</a></li>
+            <li><a href="#footer" onClick="unavailable(event)">Room Customization</a></li>
+            <li><a href="#footer" onClick="unavailable(event)">Virtual Tours</a></li>
+            <li><a href="#footer" onClick="unavailable(event)">Special Offers</a></li>
+            <li><a href="#footer" onClick="unavailable(event)">Concierge Services</a></li>
+            <li><a href="#footer" onClick="unavailable(event)">Customer Support</a></li>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Contact Us</h4>
+          <div class="footer__links">
+            <ul>
+              <li>
+                <span><i class="ri-phone-fill"></i></span>
+                <div>
+                  <h5>Phone Number</h5>
+                  <p>0936 044 8974</p>
+                </div>
+              </li>
+              <li>
+                <span><i class="ri-record-mail-line"></i></span>
+                <div>
+                  <h5>Email</h5>
+                  <p>info@hotelmiranda.com</p>
+                </div>
+              </li>
+              <li>
+                <span><i class="ri-map-pin-2-fill"></i></span>
+                <div>
+                  <h5>Location</h5>
+                  <p>168 Tibagan, Bustos, Philippines</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2025 Summer Place Resort. All rights reserved.
+      </div>
+    </footer>
+
+    <!-- For availability pop up edit as necessary -->
+    <section class="section__container room__modal" id="roomModal" >
+      
+      <div class="facilities__header">
+
+        <div id="facilities__header__availability">
+          
+          <p class="section__subheader" id="availabilityHeader">
+            <!-- Inser Date and Guest Number Input Here -->
+          </p>
+          <h2 class="section__header">Available Facilities</h2>
+          
+        </div>
+
+        <div class="section__nav">
+          <btn id="nav-btn-left-availability"><span><i class="ri-arrow-left-line"></i></span></btn>
+          <btn id="nav-btn-right-availability"><span><i class="ri-arrow-right-line"></i></span></btn>
+        </div>
+
+      </div>
+
+      <div class="facilities__grid" id="facilities__grid__availability">
+        <!-- Insert Available Facilities Here -->
+      </div>
+
+      <div class="facilities__footer">
+        <btn id="closeButton" class="close__button" onClick="closeAvailability()"><span><i class="ri-close-circle-line"></i></span></btn>
+        <button class="btn" onclick="closeAvailability(); window.location.href='#footer'">Contact Us to Book Now</button>
+      </div>
+    </section>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+    <script src="functions.js"></script>
+    
+  </body>
+</html>
